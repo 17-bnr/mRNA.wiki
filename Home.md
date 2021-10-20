@@ -1,6 +1,8 @@
 # Welcome to the mRNA wiki!
 ## Unity参考サイト
 ### 全般
+- 公式マニュアル
+  - https://docs.unity3d.com/Manual/index.html
 - 今日からはじめるUnity
   - https://qiita.com/nmxi/items/7950fb12ef925efa276d
 - Unity入門
@@ -22,3 +24,8 @@
 ### 化学構造式
 - MolView
   - https://molview.org/
+
+## その他
+### Git
+- git コマンド
+  - https://qiita.com/kohga/items/20819414da2972bc5e0d
