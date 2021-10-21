@@ -29,6 +29,15 @@
 ### 素材
 - ツイートボタン
   - https://about.twitter.com/en/who-we-are/brand-toolkit
+- jslib
+  - https://docs.unity3d.com/ja/current/Manual/webgl-interactingwithbrowserscripting.html
+  - https://blog.yuhiisk.com/archive/2015/10/12/twitter-share.html
+  - https://isemito.hatenablog.com/entry/2018/08/08/203017
+  - https://nekojara.city/unity-opennewtab
+  - https://blog.gigacreation.jp/entry/2020/10/04/223712
+  - https://teratail.com/questions/269521
+  - https://gist.github.com/froop/5370154
+  - https://developer.mozilla.org/ja/docs/Web/API/Window/open
 
 ## その他
 ### Git
